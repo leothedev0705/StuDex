@@ -1,0 +1,12 @@
+{
+  "name": "@studex/db",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "migrate": "supabase migration up",
+    "migrate:local": "supabase db reset"
+  },
+  "devDependencies": {
+    "supabase": "^1.123.4"
+  }
+}

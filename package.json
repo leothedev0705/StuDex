@@ -1,0 +1,31 @@
+{
+  "name": "studex",
+  "version": "1.0.0",
+  "description": "A purpose-built, system-level study platform engineered around cognitive science",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/desktop",
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:desktop": "npm run dev --workspace=apps/desktop",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "test:api": "npm run test --workspace=apps/api",
+    "install:all": "npm install && npm run build --workspace=packages/contracts && npm run build --workspace=packages/domain"
+  },
+  "keywords": [
+    "electron",
+    "react",
+    "typescript",
+    "study",
+    "education"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
